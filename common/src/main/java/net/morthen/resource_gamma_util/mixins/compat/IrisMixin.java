@@ -16,7 +16,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(Iris.class)
 public class IrisMixin {
 
-    @Inject(method = "toggleShaders", at = @At("HEAD"))
+    @Inject(method = "toggleShaders", at = @At("TAIL"))
     private static void resource_gamma_util$toggleShader(Minecraft minecraft, boolean enabled, CallbackInfo ci) {
         LocalPlayer p = minecraft.player;
 

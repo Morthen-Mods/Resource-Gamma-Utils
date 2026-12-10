@@ -11,7 +11,9 @@ public class FabricGammaHelper implements IGammaHelper {
 
     @Override
     public boolean isShaderEnabled() {
-        if (isIrisLoaded()) return IrisApi.getInstance().getConfig().areShadersEnabled();
+        if (isIrisLoaded()) {
+            return IrisApi.getInstance().getConfig().areShadersEnabled();
+        }
         return false;
     }
 }

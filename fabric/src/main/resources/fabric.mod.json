@@ -17,6 +17,7 @@
     "client": [ "net.morthen.resource_gamma_util.ResourceGammaUtils" ]
   },
   "mixins": [
+    "${mod_id}.compat.mixins.json",
     "${mod_id}.mixins.json"
   ],
   "depends": {

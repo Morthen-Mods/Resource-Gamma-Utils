@@ -1,9 +1,11 @@
+import net.morthen.gradle.multiloader.api.Loader
+
 plugins {
     id("net.morthen.gradle.multiloader")
 }
 
 multiloader {
-    neoFormVersion = providers.gradleProperty("neoform")
+    loader = Loader.COMMON
 }
 
 dependencies {
@@ -11,5 +13,5 @@ dependencies {
     compileOnly("org.ow2.asm:asm-tree:9.6")
     compileOnly("org.ow2.asm:asm:9.6")
 
-    compileOnly("maven.modrinth:iris:1.11.2+26.2-neoforge")
+    compileOnly("maven.modrinth:iris:1.12.4+26.4-fabric")
 }
